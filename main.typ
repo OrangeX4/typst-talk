@@ -162,7 +162,7 @@
 
 #slide[
   #set align(center + horizon)
-  #v(-1.5em)
+  #v(-1.2em)
   #image("images/meme.png")
   #v(-1.5em)
   From reddit r/LaTeX #linkto("https://www.reddit.com/r/LaTeX/comments/z2ifki/latex_vs_word_vs_pandoc_markdown/") and modfied by OrangeX4
