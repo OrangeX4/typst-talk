@@ -6,6 +6,9 @@
 
 - **西文字体：** IBM Plex Serif 和 IBM Plex Mono
 - **中文字体：** Source Han Serif SC 和 Source Han Sans SC
+- **Emoji：** 推荐 [Noto Color Emoji](https://fonts.google.com/noto/specimen/Noto+Color+Emoji)
+
+\* Typst 会渲染成一个「□」（方框），如果你配置的字体里没有任何一个能覆盖那个字或者 emoji。
 
 ## PDF 下载
 
