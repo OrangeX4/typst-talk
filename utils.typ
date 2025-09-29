@@ -1,4 +1,4 @@
-#import "@preview/octique:0.1.0": *
+#import "@preview/octique:0.1.1": *
 
 // Logos
 #let typst-color = rgb("#239DAD")
